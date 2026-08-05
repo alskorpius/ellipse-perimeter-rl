@@ -81,8 +81,8 @@ content and bears sole responsibility for it.
 
 ## Citing
 
-A Zenodo DOI will be attached to the first release; until then, please cite the
-repository (see `CITATION.cff`).
+This repository is archived on Zenodo: DOI
+[10.5281/zenodo.21798982](https://doi.org/10.5281/zenodo.21798982) (see `CITATION.cff`).
 
 ## License
 
