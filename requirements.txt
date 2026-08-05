@@ -1,0 +1,5 @@
+mpmath>=1.3
+numpy
+scipy
+python-flint>=0.9
+matplotlib  # only needed for scripts/plot_error_curve.py
